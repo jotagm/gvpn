@@ -71,7 +71,7 @@ sudo go run ./cmd/server \
   --peer 10.0.0.2
 ```
 
-### Terminal 2 — cliente (mesma máquina para teste)
+### Terminal 2 — cliente
 ```bash
 sudo go run ./cmd/client \
   --server 127.0.0.1:51820 \
@@ -84,14 +84,6 @@ sudo go run ./cmd/client \
 ping 10.0.0.1   # do cliente
 ping 10.0.0.2   # do servidor
 ```
-
-## O que falta para produção
-
-- Autenticação mútua (PSK ou certificados) — hoje qualquer um pode fazer handshake
-- MTU path discovery (PMTUD)
-- Roteamento de subnets inteiras (não só ponto-a-ponto)
-- Configuração via arquivo (estilo WireGuard)
-- Rekeying periódico (trocar chave de sessão após N minutos ou M pacotes)
 
 ## Já implementado
 
